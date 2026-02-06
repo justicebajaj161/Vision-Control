@@ -1,0 +1,6 @@
+venv
+yolov8l-world
+yolov8m-world
+yolov8s-world
+
+__pycache__
